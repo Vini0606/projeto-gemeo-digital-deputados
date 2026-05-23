@@ -1,0 +1,8 @@
+api
+connectors
+dashboard
+ingestors
+interfaces
+models
+pipelines
+repositories
