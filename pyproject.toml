@@ -10,6 +10,8 @@ dependencies = [
     "python-dotenv>=1.0",
     "apify-client>=1.7",
     "pytrends>=4.9",
+    "duckdb>=1.5.2",
+    "tenacity>=9.1.4",
 ]
 
 [dependency-groups]
@@ -37,6 +39,14 @@ target-version = "py311"
 select = ["E", "F", "I", "UP", "N"]
 ignore = ["E501"]
 
+[tool.setuptools.packages.find]
+where = ["src"]
+
 [tool.pytest.ini_options]
+pythonpath = ["."]  # <--- ESSA LINHA É A CHAVE
 testpaths = ["tests"]
-addopts = "-v --cov=src"
+addopts = "--cov=src"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

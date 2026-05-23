@@ -44,6 +44,5 @@ class Settings(BaseSettings):
     SCORE_PESO_ATIVIDADE: float = Field(default=0.25)
     SCORE_PESO_TRENDS: float = Field(default=0.15)
 
-
 # Instância única para ser importada em todo o projeto
 settings = Settings()
