@@ -1,5 +1,7 @@
 # Gêmeo Digital Legislativo
 
+> **Estado do projeto: em construção.** Implementado até aqui: a ingestão dos dados da API da Câmara dos Deputados (deputados, votações, proposições, partidos e outros) e a camada de armazenamento, com testes. Ainda não implementado: pipelines de transformação, modelos estatísticos e de machine learning, API, orquestração e dashboard. O restante deste README descreve a arquitetura planejada.
+
 > Plataforma de análise político-digital dos deputados federais brasileiros e laboratório de engenharia de dados moderno. Combina dados da Câmara dos Deputados, redes sociais e Google Trends para gerar inteligência legislativa acionável — com arquitetura **Medallion + Delta Lake**, orquestração via **Apache Airflow**, processamento distribuído com **PySpark**, princípios **SOLID**, containers **Docker** e deploy **Serverless na AWS**.
 
 ---
